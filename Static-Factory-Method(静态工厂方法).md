@@ -83,7 +83,7 @@ public RandomIntGenerator(int min) {
 ```
 当我们尝试再增加一个只传入最大值的构造方法的时候，则出现了编译错误：
 
-![image](BFFAD0B46D984CE7A64D6E56996AA2EF)
+
 
 这个是因为这两个构造方法相冲突了。
 
